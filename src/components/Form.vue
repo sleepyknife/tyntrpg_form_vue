@@ -48,7 +48,7 @@
 
         <p>聯繫方式：</p>
         <ul>
-          <li>聯繫 盧靜: rutkking@gmail.com</li>
+          <li>聯繫 桃園TRPG推廣會: tyntrpg@gmail.com</li>
           <li>
             🐈桃推相關粉專🐈：
             <a href="https://linktr.ee/tyntrpg" :ref="titleRefList.set">https://linktr.ee/tyntrpg</a>
@@ -178,11 +178,10 @@
 	  <div class="card">
             <label>活動場地資訊</label>
 			<br><br>
-            骰子貓商店：<a href="https://goo.gl/maps/gvSftUF7p4fGNvc3A">https://goo.gl/maps/gvSftUF7p4fGNvc3A</a>
-			<br>來店指南：<a href="https://goo.gl/Crhf3Q">https://goo.gl/Crhf3Q</a>
-			<br>(或Google Map搜尋”骰子貓商店”定位)
+            可樂農莊桌遊 ：<a href="google.com/maps/search/?api=1&query=可樂農莊桌遊+桃園市中壢區東明街78號">google.com/maps/search/?api=1&query=可樂農莊桌遊+桃園市中壢區東明街78號</a>
+			<br>(或Google Map搜尋”可樂農莊桌遊 ”定位)
 
-			<br>聯絡信箱： rutkking@gmail.com (主辦：盧靜)
+			<br>聯絡信箱： tyntrpg@gmail.com 
         </div>
 
       <div class="card">
